@@ -1,3 +1,2 @@
 # Cynova-Linux
-My first project: An independent Linux Distro. It will start as a derivative of Arch, then, once functional, cut ties with it entirely. 
-Planning Phase.
+An independent Linux Distro designed to be simple for everyday use, yet offering freedom over the entire system, allowing the user infinite customization and accessibility.
